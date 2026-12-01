@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "scope": "content/cn v1（一线+新一线；12.3 二线及以下 v1 不写）",
   "totals": {
+    "entries_total": 99,
     "outline_entries": 95,
-    "done": 94,
+    "done": 98,
     "todo": 0,
+    "deferred": 1,
     "oversize": 0,
     "appendix": 4,
     "appendix_done": 4,
