@@ -7,7 +7,7 @@ applies_to: [全部读者]
 collected: 2026-11
 review_by: 2027-05
 sources:
-  - 《城市生活指南》国内版正文（content/cn/，条目编号与标题以 OUTLINE.md 为准）
+  - 《城市生活指南》中国版正文（content/cn/，条目编号与标题以 OUTLINE.md 为准）
     https://github.com/future2017/CityLifeGuide/blob/main/content/cn/OUTLINE.md
 ---
 

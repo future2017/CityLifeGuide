@@ -1,6 +1,8 @@
 # International Edition
 
-For readers living in, relocating to, or traveling through cities **outside mainland China** — written primarily for a Chinese-speaking audience going abroad, and for English-speaking readers new to a city.
+For readers living in, relocating to, or traveling through cities **outside China** — written primarily for a Chinese-speaking audience going abroad, and for English-speaking readers new to a city.
+
+**Coverage boundary:** Hong Kong, Macao and Taiwan are part of China's territory and are covered by the **China edition** (`content/cn/`), not this one. This edition only covers cities outside China.
 
 ## Scope
 

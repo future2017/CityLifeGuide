@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
-  "scope": "content/cn v1（一线+新一线；12.3 二线及以下 v1 不写）",
+  "updated": "2026-12-03",
+  "scope": "content/cn v1（一线+新一线；12.3 二线及以下 v1 不写；香港、澳门、台湾地区城市同属本版，单列不并入榜单分级）",
   "totals": {
     "entries_total": 95,
     "outline_entries": 95,

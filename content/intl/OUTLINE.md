@@ -1,7 +1,9 @@
 # International Edition · Outline & Contents
 
-> v0.1 · 2026-09-29
+> v0.1 · 2026-09-29（2026-12-03 修订：明确覆盖边界）
 > Audience: (a) Chinese-speaking readers relocating abroad, (b) English-speaking readers new to a city outside their home country.
+>
+> **Out of scope:** all cities in China — mainland, Hong Kong, Macao and Taiwan. They belong to the **China edition** (`content/cn/`), which also keeps the China-specific procedure structure. This outline covers cities **outside China** only.
 
 ---
 

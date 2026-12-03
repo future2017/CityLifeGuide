@@ -7,9 +7,9 @@ applies_to: [维护者, 长期读者]
 collected: 2026-11
 review_by: 2027-05
 sources:
-  - 《城市生活指南》国内版任务板（条目状态、字数、采集与复核日期）
+  - 《城市生活指南》中国版任务板（条目状态、字数、采集与复核日期）
     https://github.com/future2017/CityLifeGuide/blob/main/tasks/city-guide-board.json
-  - 《城市生活指南》国内版大纲与体例约定
+  - 《城市生活指南》中国版大纲与体例约定
     https://github.com/future2017/CityLifeGuide/blob/main/content/cn/OUTLINE.md
   - 国家法律法规数据库（法规现行版本核验入口，全国人大主办）
     https://flk.npc.gov.cn/
