@@ -3,10 +3,10 @@
   "updated": "2026-12-03",
   "scope": "content/cn v1（一线+新一线；12.3 二线及以下 v1 不写；香港、澳门、台湾地区城市同属本版，单列不并入榜单分级）",
   "totals": {
-    "entries_total": 95,
-    "outline_entries": 95,
+    "entries_total": 98,
+    "outline_entries": 98,
     "done": 94,
-    "todo": 0,
+    "todo": 3,
     "deferred": 1,
     "oversize": 0,
     "appendix": 4,
@@ -922,6 +922,33 @@
       "chars": 6840,
       "note": "正文 6840 汉字；24 条 A 级来源；各地差异表 13 行",
       "updated": "2026-11-24"
+    },
+    {
+      "id": "12.5",
+      "part": 12,
+      "title": "香港：内地居民在港生活与办事",
+      "file": "content/cn/12-city-differences/hong-kong.md",
+      "status": "todo",
+      "chars": 0,
+      "note": "法域：香港特别行政区。来源以 *.gov.hk 为主（入境处、税务局、差饷物业估价署、电子版法例、政府一站通）"
+    },
+    {
+      "id": "12.6",
+      "part": 12,
+      "title": "澳门：内地居民在澳生活与办事",
+      "file": "content/cn/12-city-differences/macao.md",
+      "status": "todo",
+      "chars": 0,
+      "note": "法域：澳门特别行政区。来源以 *.gov.mo 为主（身份证明局、财政局、印务局、统计暨普查局、政府入口网站）"
+    },
+    {
+      "id": "12.7",
+      "part": 12,
+      "title": "台湾地区（台北、高雄）：内地居民赴台生活与办事",
+      "file": "content/cn/12-city-differences/taiwan-region-taipei-kaohsiung.md",
+      "status": "todo",
+      "chars": 0,
+      "note": "法域：台湾地区；台北、高雄两市差异放「各地差异」表。来源以 *.gov.tw 为主；表述统一「台湾地区」"
     }
   ],
   "oversize": [],

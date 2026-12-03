@@ -2,8 +2,10 @@
 """Source-quality gate for front-matter `sources` URLs.
 
 Tiers:
-  A  official first party  – *.gov.cn, *.npc.gov.cn, flk.npc.gov.cn  (required for
-     every policy / legal / fee / deadline claim)
+  A  official first party  – *.gov.cn, *.npc.gov.cn, flk.npc.gov.cn;
+     for the HK / Macao / Taiwan chapters also *.gov.hk, *.gov.mo, *.gov.tw
+     (their own SAR / regional government portals are the first-party source —
+     there is no gov.cn page that states HK/Macao/Taiwan procedure rules)
   B  institutional official – hospital, CDC, Red Cross, university, state media
      official sites; acceptable for operational detail, NOT as the sole source
      of a policy rule
@@ -23,8 +25,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-OFFICIAL_SUFFIXES = (".gov.cn", ".npc.gov.cn")
-OFFICIAL_EXACT = {"gov.cn", "npc.gov.cn", "flk.npc.gov.cn"}
+OFFICIAL_SUFFIXES = (".gov.cn", ".npc.gov.cn", ".gov.hk", ".gov.mo", ".gov.tw")
+OFFICIAL_EXACT = {"gov.cn", "npc.gov.cn", "flk.npc.gov.cn", "gov.hk", "gov.mo", "gov.tw"}
 # Non-policy links that are legitimately first party.
 ALLOW_EXACT = {"creativecommons.org", "github.com", "www.github.com"}
 
